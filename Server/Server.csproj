@@ -1,10 +1,11 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Server</RootNamespace>
+    <UserSecretsId>634e8292-3e83-4987-b58e-470f34b86638</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
